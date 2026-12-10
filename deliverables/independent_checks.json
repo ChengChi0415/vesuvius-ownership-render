@@ -1,0 +1,159 @@
+{
+  "patches": [
+    {
+      "center_rc": [
+        205,
+        187
+      ],
+      "brute_force_comparisons": 256,
+      "max_distance_disagreement": 0.0,
+      "prominence_peaks_by_radius": {
+        "6": {
+          "baseline_local_maxima_with_prominence_12": 1080,
+          "rejected_geometry_peaks": 0,
+          "rays_with_two_or_more_baseline_peaks": 159,
+          "rays_with_rejected_peak": 0
+        },
+        "12": {
+          "baseline_local_maxima_with_prominence_12": 1966,
+          "rejected_geometry_peaks": 85,
+          "rays_with_two_or_more_baseline_peaks": 727,
+          "rays_with_rejected_peak": 80
+        },
+        "18": {
+          "baseline_local_maxima_with_prominence_12": 2990,
+          "rejected_geometry_peaks": 265,
+          "rays_with_two_or_more_baseline_peaks": 991,
+          "rays_with_rejected_peak": 224
+        },
+        "24": {
+          "baseline_local_maxima_with_prominence_12": 4007,
+          "rejected_geometry_peaks": 491,
+          "rays_with_two_or_more_baseline_peaks": 1021,
+          "rays_with_rejected_peak": 349
+        },
+        "36": {
+          "baseline_local_maxima_with_prominence_12": 5962,
+          "rejected_geometry_peaks": 1225,
+          "rays_with_two_or_more_baseline_peaks": 1024,
+          "rays_with_rejected_peak": 719
+        },
+        "54": {
+          "baseline_local_maxima_with_prominence_12": 9036,
+          "rejected_geometry_peaks": 2675,
+          "rays_with_two_or_more_baseline_peaks": 1024,
+          "rays_with_rejected_peak": 996
+        }
+      },
+      "strongest_rejected_peak": {
+        "ray_rc": [
+          11,
+          2
+        ],
+        "offset": 8.0,
+        "intensity": 255,
+        "retained_max": 105,
+        "owner_cell_rc": [
+          203,
+          183
+        ],
+        "nearest_nonlocal_cell_rc": [
+          203,
+          416
+        ],
+        "local_distance_minus_nonlocal": 5.836464270422665,
+        "nearest_surface_distance": 2.0827772570208207
+      }
+    },
+    {
+      "center_rc": [
+        205,
+        421
+      ],
+      "brute_force_comparisons": 256,
+      "max_distance_disagreement": 0.0,
+      "prominence_peaks_by_radius": {
+        "6": {
+          "baseline_local_maxima_with_prominence_12": 1088,
+          "rejected_geometry_peaks": 0,
+          "rays_with_two_or_more_baseline_peaks": 133,
+          "rays_with_rejected_peak": 0
+        },
+        "12": {
+          "baseline_local_maxima_with_prominence_12": 1803,
+          "rejected_geometry_peaks": 109,
+          "rays_with_two_or_more_baseline_peaks": 628,
+          "rays_with_rejected_peak": 109
+        },
+        "18": {
+          "baseline_local_maxima_with_prominence_12": 2823,
+          "rejected_geometry_peaks": 508,
+          "rays_with_two_or_more_baseline_peaks": 946,
+          "rays_with_rejected_peak": 395
+        },
+        "24": {
+          "baseline_local_maxima_with_prominence_12": 3754,
+          "rejected_geometry_peaks": 958,
+          "rays_with_two_or_more_baseline_peaks": 1012,
+          "rays_with_rejected_peak": 592
+        },
+        "36": {
+          "baseline_local_maxima_with_prominence_12": 5725,
+          "rejected_geometry_peaks": 2430,
+          "rays_with_two_or_more_baseline_peaks": 1024,
+          "rays_with_rejected_peak": 940
+        },
+        "54": {
+          "baseline_local_maxima_with_prominence_12": 8763,
+          "rejected_geometry_peaks": 5401,
+          "rays_with_two_or_more_baseline_peaks": 1024,
+          "rays_with_rejected_peak": 1023
+        }
+      },
+      "strongest_rejected_peak": {
+        "ray_rc": [
+          0,
+          4
+        ],
+        "offset": 46.0,
+        "intensity": 255,
+        "retained_max": 93,
+        "owner_cell_rc": [
+          201,
+          418
+        ],
+        "nearest_nonlocal_cell_rc": [
+          200,
+          635
+        ],
+        "local_distance_minus_nonlocal": 45.45704143120844,
+        "nearest_surface_distance": 0.33169261076701617
+      }
+    }
+  ],
+  "geometry_control": {
+    "center_rc": [
+      272,
+      115
+    ],
+    "selection": "Largest finite nearest nonlocal vertex separation among 2000 fixed-seed candidate centers, no CT values considered; UV separation >6.",
+    "nearest_nonlocal_vertex_distance_at_center": 124.76918318690282,
+    "sample_positions": 111616,
+    "rejected_by_radius": {
+      "6": 0,
+      "12": 0,
+      "18": 0,
+      "24": 0,
+      "36": 0,
+      "54": 388
+    },
+    "geometry": {
+      "candidate_triangles": 2970,
+      "queries": 111616,
+      "unique_voxel_centres": 103517,
+      "max_triangle_radius": 16.833261662037987,
+      "max_exact_candidate_count": 96,
+      "max_nearest_distance": 54.75970129706977
+    }
+  }
+}

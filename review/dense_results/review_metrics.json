@@ -1,0 +1,260 @@
+{
+  "collision_A": {
+    "r9_physical_sigma": {
+      "depth_samples": 19,
+      "sample_step_um": 7.91,
+      "window_support_um": 150.29,
+      "sigma_samples": 0.45512010113780027,
+      "sigma_um": 3.6,
+      "uv_rays": 25600,
+      "nonzero_complete_depths": 19,
+      "reject_fraction": 0.017214226973684212,
+      "rays_any_rejection_fraction": 0.133359375,
+      "zero_offset_rejected": 0,
+      "baseline_occupancy": {
+        "median": 0.3684210526315789,
+        "p90": 0.631578947368421,
+        "clean_fraction": 0.7278125,
+        "bad_fraction": 0.133828125
+      },
+      "retained_bright_fixed_window": {
+        "median": 0.3684210526315789,
+        "p90": 0.631578947368421,
+        "clean_fraction": 0.7515625,
+        "bad_fraction": 0.1115625
+      },
+      "conditional_occupancy_on_retained": {
+        "median": 0.3684210526315789,
+        "p90": 0.631578947368421,
+        "clean_fraction": 0.7376171875,
+        "bad_fraction": 0.1344140625
+      },
+      "zero_filled_gate_illustrative": {
+        "median": 0.3684210526315789,
+        "p90": 0.631578947368421,
+        "clean_fraction": 0.74265625,
+        "bad_fraction": 0.114765625
+      },
+      "baseline_detected_peaks": 31518,
+      "baseline_peaks_rejected": 310,
+      "baseline_multipeak_fraction": 0.251015625,
+      "retained_original_multipeak_fraction": 0.2430078125,
+      "original_max_rejected_ray_fraction": 0.0362890625,
+      "intensity_max_drop_mean": 1.1309765577316284
+    },
+    "r9_gate_native_sigma": {
+      "depth_samples": 19,
+      "sample_step_um": 7.91,
+      "window_support_um": 150.29,
+      "sigma_samples": 1.5,
+      "sigma_um": 11.865,
+      "uv_rays": 25600,
+      "nonzero_complete_depths": 19,
+      "reject_fraction": 0.017214226973684212,
+      "rays_any_rejection_fraction": 0.133359375,
+      "zero_offset_rejected": 0,
+      "baseline_occupancy": {
+        "median": 0.5263157894736842,
+        "p90": 0.8421052631578947,
+        "clean_fraction": 0.4308203125,
+        "bad_fraction": 0.382578125
+      },
+      "retained_bright_fixed_window": {
+        "median": 0.5263157894736842,
+        "p90": 0.7894736842105263,
+        "clean_fraction": 0.4521875,
+        "bad_fraction": 0.3534765625
+      },
+      "conditional_occupancy_on_retained": {
+        "median": 0.5263157894736842,
+        "p90": 0.8421052631578947,
+        "clean_fraction": 0.4391015625,
+        "bad_fraction": 0.3802734375
+      },
+      "zero_filled_gate_illustrative": {
+        "median": 0.5263157894736842,
+        "p90": 0.7894736842105263,
+        "clean_fraction": 0.435703125,
+        "bad_fraction": 0.3634765625
+      },
+      "baseline_detected_peaks": 22675,
+      "baseline_peaks_rejected": 44,
+      "baseline_multipeak_fraction": 0.035546875,
+      "retained_original_multipeak_fraction": 0.035078125,
+      "original_max_rejected_ray_fraction": 0.04109375,
+      "intensity_max_drop_mean": 1.1309765577316284
+    }
+  },
+  "collision_B": {
+    "r9_physical_sigma": {
+      "depth_samples": 19,
+      "sample_step_um": 7.91,
+      "window_support_um": 150.29,
+      "sigma_samples": 0.45512010113780027,
+      "sigma_um": 3.6,
+      "uv_rays": 25600,
+      "nonzero_complete_depths": 19,
+      "reject_fraction": 0.018754111842105264,
+      "rays_any_rejection_fraction": 0.1904296875,
+      "zero_offset_rejected": 0,
+      "baseline_occupancy": {
+        "median": 0.3684210526315789,
+        "p90": 0.5263157894736842,
+        "clean_fraction": 0.845078125,
+        "bad_fraction": 0.0461328125
+      },
+      "retained_bright_fixed_window": {
+        "median": 0.3157894736842105,
+        "p90": 0.5263157894736842,
+        "clean_fraction": 0.8752734375,
+        "bad_fraction": 0.025234375
+      },
+      "conditional_occupancy_on_retained": {
+        "median": 0.35294117647058826,
+        "p90": 0.5263157894736842,
+        "clean_fraction": 0.8626953125,
+        "bad_fraction": 0.04234375
+      },
+      "zero_filled_gate_illustrative": {
+        "median": 0.3157894736842105,
+        "p90": 0.5263157894736842,
+        "clean_fraction": 0.8737890625,
+        "bad_fraction": 0.0262109375
+      },
+      "baseline_detected_peaks": 28798,
+      "baseline_peaks_rejected": 104,
+      "baseline_multipeak_fraction": 0.1626171875,
+      "retained_original_multipeak_fraction": 0.1598828125,
+      "original_max_rejected_ray_fraction": 0.0253515625,
+      "intensity_max_drop_mean": 0.2826562523841858
+    },
+    "r9_gate_native_sigma": {
+      "depth_samples": 19,
+      "sample_step_um": 7.91,
+      "window_support_um": 150.29,
+      "sigma_samples": 1.5,
+      "sigma_um": 11.865,
+      "uv_rays": 25600,
+      "nonzero_complete_depths": 19,
+      "reject_fraction": 0.018754111842105264,
+      "rays_any_rejection_fraction": 0.1904296875,
+      "zero_offset_rejected": 0,
+      "baseline_occupancy": {
+        "median": 0.42105263157894735,
+        "p90": 0.631578947368421,
+        "clean_fraction": 0.6764453125,
+        "bad_fraction": 0.1366015625
+      },
+      "retained_bright_fixed_window": {
+        "median": 0.42105263157894735,
+        "p90": 0.5789473684210527,
+        "clean_fraction": 0.7151953125,
+        "bad_fraction": 0.09640625
+      },
+      "conditional_occupancy_on_retained": {
+        "median": 0.42105263157894735,
+        "p90": 0.631578947368421,
+        "clean_fraction": 0.6933984375,
+        "bad_fraction": 0.1291015625
+      },
+      "zero_filled_gate_illustrative": {
+        "median": 0.42105263157894735,
+        "p90": 0.631578947368421,
+        "clean_fraction": 0.709765625,
+        "bad_fraction": 0.1069140625
+      },
+      "baseline_detected_peaks": 21698,
+      "baseline_peaks_rejected": 9,
+      "baseline_multipeak_fraction": 0.020234375,
+      "retained_original_multipeak_fraction": 0.0201171875,
+      "original_max_rejected_ray_fraction": 0.0426953125,
+      "intensity_max_drop_mean": 0.2826562523841858
+    }
+  },
+  "geometry_clean_control": {
+    "r9_physical_sigma": {
+      "depth_samples": 19,
+      "sample_step_um": 7.91,
+      "window_support_um": 150.29,
+      "sigma_samples": 0.45512010113780027,
+      "sigma_um": 3.6,
+      "uv_rays": 25600,
+      "nonzero_complete_depths": 19,
+      "reject_fraction": 0.0,
+      "rays_any_rejection_fraction": 0.0,
+      "zero_offset_rejected": 0,
+      "baseline_occupancy": {
+        "median": 0.42105263157894735,
+        "p90": 0.631578947368421,
+        "clean_fraction": 0.6632421875,
+        "bad_fraction": 0.1161328125
+      },
+      "retained_bright_fixed_window": {
+        "median": 0.42105263157894735,
+        "p90": 0.631578947368421,
+        "clean_fraction": 0.6632421875,
+        "bad_fraction": 0.1161328125
+      },
+      "conditional_occupancy_on_retained": {
+        "median": 0.42105263157894735,
+        "p90": 0.631578947368421,
+        "clean_fraction": 0.6632421875,
+        "bad_fraction": 0.1161328125
+      },
+      "zero_filled_gate_illustrative": {
+        "median": 0.42105263157894735,
+        "p90": 0.631578947368421,
+        "clean_fraction": 0.6632421875,
+        "bad_fraction": 0.1161328125
+      },
+      "baseline_detected_peaks": 34171,
+      "baseline_peaks_rejected": 0,
+      "baseline_multipeak_fraction": 0.3383203125,
+      "retained_original_multipeak_fraction": 0.3383203125,
+      "original_max_rejected_ray_fraction": 0.0,
+      "intensity_max_drop_mean": 0.0
+    },
+    "r9_gate_native_sigma": {
+      "depth_samples": 19,
+      "sample_step_um": 7.91,
+      "window_support_um": 150.29,
+      "sigma_samples": 1.5,
+      "sigma_um": 11.865,
+      "uv_rays": 25600,
+      "nonzero_complete_depths": 19,
+      "reject_fraction": 0.0,
+      "rays_any_rejection_fraction": 0.0,
+      "zero_offset_rejected": 0,
+      "baseline_occupancy": {
+        "median": 0.5263157894736842,
+        "p90": 0.7368421052631579,
+        "clean_fraction": 0.393671875,
+        "bad_fraction": 0.3253515625
+      },
+      "retained_bright_fixed_window": {
+        "median": 0.5263157894736842,
+        "p90": 0.7368421052631579,
+        "clean_fraction": 0.393671875,
+        "bad_fraction": 0.3253515625
+      },
+      "conditional_occupancy_on_retained": {
+        "median": 0.5263157894736842,
+        "p90": 0.7368421052631579,
+        "clean_fraction": 0.393671875,
+        "bad_fraction": 0.3253515625
+      },
+      "zero_filled_gate_illustrative": {
+        "median": 0.5263157894736842,
+        "p90": 0.7368421052631579,
+        "clean_fraction": 0.393671875,
+        "bad_fraction": 0.3253515625
+      },
+      "baseline_detected_peaks": 22675,
+      "baseline_peaks_rejected": 0,
+      "baseline_multipeak_fraction": 0.0405078125,
+      "retained_original_multipeak_fraction": 0.0405078125,
+      "original_max_rejected_ray_fraction": 0.0,
+      "intensity_max_drop_mean": 0.0
+    }
+  }
+}

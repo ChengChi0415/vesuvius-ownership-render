@@ -1,0 +1,387 @@
+{
+  "source_mesh": "mesh2399",
+  "input_sha256": {
+    "x.tif": "9c62f5e81d355147c60d5684ce291a60573faaa9e52e7bb905cd749d2b0961ad",
+    "y.tif": "3a4525bdd999adddfec6b34392d80c97403f332a47f336cd72faacf37e8eef7a",
+    "z.tif": "2097083df4a30f1d00e9c3023c548370fee97edba8ad0efd1d41c0e47ecf74bb",
+    "meta.json": "f378a2ec450dee332840e3b5482e427d9ef2115a169c68d0a0278e50adc1d7e4"
+  },
+  "CT_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "radius": 31,
+  "local_uv_cell_threshold": 3,
+  "distance_margin_voxels": 3.2972071696540226,
+  "render_subdivision": 4,
+  "distance_query": "integer CT voxel centres used for nearest-neighbor sampling",
+  "patches": [
+    {
+      "center_rc": [
+        205,
+        187
+      ],
+      "shape": [
+        32,
+        32,
+        63
+      ],
+      "geometry": {
+        "candidate_triangles": 930,
+        "queries": 64512,
+        "unique_voxel_centres": 61027,
+        "max_triangle_radius": 51.371890773209664,
+        "max_exact_candidate_count": 24,
+        "max_nearest_distance": 35.85228805869283
+      },
+      "chunk_sha256": {
+        "89/74/46": "18539d0c3a16e0192233acff455cb6cc8664e59808bba1fc8b6691bd2d73a60b",
+        "89/75/46": "d03505a1d563c91f4bfdd6d65133bc61f5334ef1e41226b014b44d5ad10056af",
+        "89/75/47": "5e551639db66556814240588b255692bd165f4dbb687222bdc0298ea1baa3f96",
+        "90/73/48": "190a9ab9178683a7c9f5d0b222ac0dffac9d4ca3724eca5b4b3c5ac1d64c6f3a",
+        "90/73/49": "12b69d2e20c8264f384a447a81a45df0c26efe7fc1e2cad5bd4562ea7849d39f",
+        "90/73/50": "a3f2ae42355614b6522fcb835f940f46acf2e818f45ceb2f08b8ec6354aa9824",
+        "90/74/46": "859d63a911b50904c477ac8e1fba1084230c51c02757523751a8d0116848d44f",
+        "90/74/47": "ec4c2cebd571bdbcc22b8a9b64eb26613a9a736eff22b880e91f8fe65d7a1ff5",
+        "90/74/48": "741f6a7b821ccaba5ea62579c2023a528046bf0dfba56a6142f136df92d11ac8",
+        "90/74/49": "c77302ef5fbc1a84e7ab4bdc74a642c9b7fa2ee009a0bab3f1410a4ceb926900",
+        "90/75/46": "e324d60a08551aeeb4297c9fc567f9f094d1f661c9c102efe893dad32a9d66b3",
+        "90/75/47": "7f6c6433eb0e3a834020168ce7f15ea6d35f8790fc7847d497c5e5722a903480",
+        "91/72/49": "5d5f8a4e84918263b279c3c90a3c4534c3dd909d01731e1ab6da83f82fd791e7",
+        "91/73/47": "7388b828c373f6c2a34af1103ffb681d74cb40a7f9d9017acb2fa685e8902d56",
+        "91/73/48": "e2510a454d5e9809779e43dce923034dacb69e980104415be18194e681e9a8e2",
+        "91/73/49": "1b80d23227189c6b1c1a4448f8d55f7e24a8e01ffe0bf301670e6209f3cf0322",
+        "91/73/50": "0b9fffd7a66a16e80eaf7105950b231b300b07e95219a223d5c6ce5d96e277c5",
+        "91/74/46": "7e8070e2592a767afbd38da1d8f8dbaba084c635d437cff204a96a956f56d5b2",
+        "91/74/47": "82d84925bb5a186e7a0142748f75f1cd7c6d3bae51a680b3ea74edc914e4ea0e",
+        "91/74/48": "39e709005bbe7c1a4ca5f7038ae85d4a8d03cb16d01f62aa3f2036d364f683f1",
+        "91/74/49": "25adf9fca810acb968c9b1281f36d8fc14f1ace0ba0900c4c89db87190b21835",
+        "91/75/46": "8c579a5513791a238cce46b821f4baedaff44e959b8dabc0a97a8c8113255980",
+        "91/75/47": "691ed6b6e8aea8f997508ac450a4642b94ec62f87de935c6af162dfb27d8df69",
+        "92/72/48": "5b7182ac712603b42f64749c6dadafc12cc96d61f1913139fa07c00e9092bb72",
+        "92/72/49": "0b281a43302d03fd90640595fdd24f3caf5e59e413889ccef0570358e359a164",
+        "92/73/47": "7d42ad1758360557da83938bc2cc69aec0e5327258eb547ab254aa9cdf2c2dcb",
+        "92/73/48": "168877dfc0086e65731431cc7335936d8cbbf4da08087e2a137a22f5902552b8",
+        "92/73/49": "74fbe029684fde733c0c8d4018985b4d42a38f6cb57e4789d37500f2e19416f7",
+        "92/74/46": "e6a22cb3f3a6a3d554b364fe7e24188fdb60d732176cb24e0c151d5ea426a182",
+        "92/74/47": "b182118f9f0ed3e35ede489ef15413833a064f6545f4bd6f67d3663931771e57",
+        "92/74/48": "fafb8c392a3f572fed4ac2dd6f1e3bf05ceff8b784da5169f60416a486e51dcf",
+        "92/75/46": "01453aac177cf9e6fbfa09d65cb48abc5aaee3490ca31a164442713dfb9d3c97",
+        "92/75/47": "1fcba7e7a0e13b7374127acbcb1540c75c63e59a63c8007b772d3913d33853d7",
+        "93/72/48": "0aff403fc308f49b46f835d61ecb656a844c8c7622d0197528162960ce756584",
+        "93/72/49": "eedb6fb0c701ebab564b1851c4340d04704e516352e1377cbcd588b5f99540ad",
+        "93/73/48": "3ee23d2195725b98d1aa711334aa20b107ddd97c00ca52bdef5a49b52c20663c",
+        "93/73/49": "8d8f6328ce549aeec48caf14a662d5a79c670a905cbc49c6de7e2b3df9236118",
+        "93/74/46": "78936b174dc96e9eeac169fd15e412bd8421393e18933a4998cd9bef9d61d401",
+        "93/74/47": "8bf1e0398e86cb47c9ef1f3ab1dc383344921beac3b5ababc18ba0316abddc6a",
+        "93/74/48": "28abf25a92feae75263727eeb4500df0768a2821e4687975b1fa177a2d1ebd35",
+        "93/75/46": "0ea6ac9d26911ea4cb2469738a68b97c8217ecb87d3913ab4e194795f53d92e4",
+        "93/75/47": "7e9eda02f7ba00120a29f7e20c486ce7ea7f81e5a65902b6f833917fdf49bbf0",
+        "94/72/48": "f8d0c167c9a2348417eabf0b013a4284ed7b411c68360fad250244e69789899a",
+        "94/72/49": "46cfdf17d91b55ba4ba12c4ea1f2adc286a90efcd90b7ad7abd8e5567ac1e228",
+        "94/73/48": "b00e8fcc8da39f23aa34ad4ecf00ad6dee85950a878128c44f30e8471990f78b",
+        "94/73/49": "5c9dce9ea0703ded76c8e5ebe82009460f1977dbb2da399c6edbd772d303e455",
+        "94/74/48": "8d4dda5239d504f6f9e2d2c5d2a0dbc9d8993c4a5c3fa05a19dcc14612ced86a"
+      },
+      "results_by_halfwidth": {
+        "6": {
+          "sample_positions": 13312,
+          "rejected_samples": 0,
+          "rays_with_rejections": 0,
+          "max_reducer_changed_rays": 0,
+          "mean_max_reducer_drop": 0.0,
+          "mean_reducer_change": 0.0,
+          "zero_offset_rejected": 0
+        },
+        "12": {
+          "sample_positions": 25600,
+          "rejected_samples": 0,
+          "rays_with_rejections": 0,
+          "max_reducer_changed_rays": 0,
+          "mean_max_reducer_drop": 0.0,
+          "mean_reducer_change": 0.0,
+          "zero_offset_rejected": 0
+        },
+        "18": {
+          "sample_positions": 37888,
+          "rejected_samples": 21,
+          "rays_with_rejections": 18,
+          "max_reducer_changed_rays": 3,
+          "mean_max_reducer_drop": 0.0478515625,
+          "mean_reducer_change": -0.01380539300461174,
+          "zero_offset_rejected": 0
+        },
+        "24": {
+          "sample_positions": 50176,
+          "rejected_samples": 361,
+          "rays_with_rejections": 84,
+          "max_reducer_changed_rays": 19,
+          "mean_max_reducer_drop": 0.30859375,
+          "mean_reducer_change": -0.14799432769180987,
+          "zero_offset_rejected": 0
+        },
+        "31": {
+          "sample_positions": 64512,
+          "rejected_samples": 1256,
+          "rays_with_rejections": 156,
+          "max_reducer_changed_rays": 36,
+          "mean_max_reducer_drop": 0.7939453125,
+          "mean_reducer_change": -0.28398958369405497,
+          "zero_offset_rejected": 0
+        }
+      },
+      "max_intensity_drop": 96.0,
+      "profile_pixel_rc": [
+        11,
+        3
+      ],
+      "rejected_margin_stats": {
+        "min": 3.298001913088857,
+        "median": 11.683988696890449
+      }
+    },
+    {
+      "center_rc": [
+        205,
+        421
+      ],
+      "shape": [
+        32,
+        32,
+        63
+      ],
+      "geometry": {
+        "candidate_triangles": 1046,
+        "queries": 64512,
+        "unique_voxel_centres": 61809,
+        "max_triangle_radius": 51.371890773209664,
+        "max_exact_candidate_count": 24,
+        "max_nearest_distance": 33.5667239421093
+      },
+      "chunk_sha256": {
+        "90/72/48": "3b0da92e1206829ab133812c8a55cdb742ebe008fc491450a2e58c722cce3bd7",
+        "90/72/49": "15e53b9e0cdbd1fa1eda6a311fe60f0df1b158ae0354df6f3d0d67d55d6fd0af",
+        "90/73/45": "70f9ff48d9bbe5d750177d74006f5cc52edc0f93f2aad569dc318a7ed5c83bca",
+        "90/73/46": "9c3c0bcdb0f63c5887a51cd456c0676b10d76fa980e61f4e4842b33380a49820",
+        "90/73/47": "3fc61541eb7481a9b81c36fbdcaba674683ae83195167dfac5ed369bc3817de2",
+        "90/73/48": "190a9ab9178683a7c9f5d0b222ac0dffac9d4ca3724eca5b4b3c5ac1d64c6f3a",
+        "90/73/49": "12b69d2e20c8264f384a447a81a45df0c26efe7fc1e2cad5bd4562ea7849d39f",
+        "90/74/45": "66251d0568f87c2f63df36dce12b82cbd34d99b8327c5d7abac693d698a07ffa",
+        "90/74/46": "859d63a911b50904c477ac8e1fba1084230c51c02757523751a8d0116848d44f",
+        "90/74/47": "ec4c2cebd571bdbcc22b8a9b64eb26613a9a736eff22b880e91f8fe65d7a1ff5",
+        "91/72/48": "e3851712057a0314d0dd23ab98821d3a4ec70352945155e274c27dff29e68fde",
+        "91/72/49": "5d5f8a4e84918263b279c3c90a3c4534c3dd909d01731e1ab6da83f82fd791e7",
+        "91/73/45": "b9ee9fb52329fb417f612b50594b5db32d312c12b84efaccef58f6ab9b981cb7",
+        "91/73/46": "ef49a74e7478ca6145448cbb51876c3223f0017c3d8db37cd56ccdad677fbdf4",
+        "91/73/47": "7388b828c373f6c2a34af1103ffb681d74cb40a7f9d9017acb2fa685e8902d56",
+        "91/73/48": "e2510a454d5e9809779e43dce923034dacb69e980104415be18194e681e9a8e2",
+        "91/73/49": "1b80d23227189c6b1c1a4448f8d55f7e24a8e01ffe0bf301670e6209f3cf0322",
+        "91/74/45": "421e8139c60b067ea07ee225ab78f1cc9082a74ee8d8b5c26bee9c0e74fcf13a",
+        "91/74/46": "7e8070e2592a767afbd38da1d8f8dbaba084c635d437cff204a96a956f56d5b2",
+        "91/74/47": "82d84925bb5a186e7a0142748f75f1cd7c6d3bae51a680b3ea74edc914e4ea0e",
+        "92/72/47": "1bb2d5e36cb0c8408aeeb1a7947f2d47ac3c1aa71d3b924f60ab83773af7e8a3",
+        "92/72/48": "5b7182ac712603b42f64749c6dadafc12cc96d61f1913139fa07c00e9092bb72",
+        "92/72/49": "0b281a43302d03fd90640595fdd24f3caf5e59e413889ccef0570358e359a164",
+        "92/73/45": "dae3ba8a22443a46e493ca33cb9d6ab48614be676ae725802f3864f9b8b05564",
+        "92/73/46": "03468dc0ea22c7c7ac906e276679bb16fcd926df2fb022e0c7bfa0b832a1fae5",
+        "92/73/47": "7d42ad1758360557da83938bc2cc69aec0e5327258eb547ab254aa9cdf2c2dcb",
+        "92/73/48": "168877dfc0086e65731431cc7335936d8cbbf4da08087e2a137a22f5902552b8",
+        "92/73/49": "74fbe029684fde733c0c8d4018985b4d42a38f6cb57e4789d37500f2e19416f7",
+        "92/74/45": "8ed3e7b8e6a854e2c1f887950ca63f9bbd78c291047943c3f3011a57143265ff",
+        "92/74/46": "e6a22cb3f3a6a3d554b364fe7e24188fdb60d732176cb24e0c151d5ea426a182",
+        "92/74/47": "b182118f9f0ed3e35ede489ef15413833a064f6545f4bd6f67d3663931771e57",
+        "93/72/47": "a77d0b7e5f02fdb2b0db1682f88b7a881a743d2ba5366d505c44572add675a3b",
+        "93/72/48": "0aff403fc308f49b46f835d61ecb656a844c8c7622d0197528162960ce756584",
+        "93/73/44": "2fb0f24ef5994b04bd038dda27430dd58521ddbb5e9dfe648cf975a30ebd1162",
+        "93/73/45": "cfec6008aa03723544c2a15b1d2678de76dd1bb816ec044974edb22750844d35",
+        "93/73/46": "39d2c5c92c9243f558d24a7ae73a710741d21b5e396f6d8fafa85bbe1e982a27",
+        "93/73/47": "995b6682b3c49c6272d5615e79585697c83a3214f7941e1d0e4a9647361ff041",
+        "93/73/48": "3ee23d2195725b98d1aa711334aa20b107ddd97c00ca52bdef5a49b52c20663c",
+        "93/74/44": "f74caea7e93e8ca2ed5c410f117e7b3d6240c98530219b5510d051116e5c12a7",
+        "93/74/45": "87ec9f1be54712c48183ccf1a6e3d578d62fee19dd8e7bf692cbc0a4eea23070",
+        "94/72/48": "f8d0c167c9a2348417eabf0b013a4284ed7b411c68360fad250244e69789899a",
+        "94/73/45": "c29cee0dac9fac16522b847ae01390296887144980db191b9d8101b30e5991d5",
+        "94/73/46": "2e634a140d542337612fb93a95d15035441b8a46627f0e48d2015535d69ff3e7",
+        "94/73/47": "fcb3a41db2f4af8f118095036cfff58216082f73306f6ce6899db084ba1eef23",
+        "94/73/48": "b00e8fcc8da39f23aa34ad4ecf00ad6dee85950a878128c44f30e8471990f78b"
+      },
+      "results_by_halfwidth": {
+        "6": {
+          "sample_positions": 13312,
+          "rejected_samples": 0,
+          "rays_with_rejections": 0,
+          "max_reducer_changed_rays": 0,
+          "mean_max_reducer_drop": 0.0,
+          "mean_reducer_change": 0.0,
+          "zero_offset_rejected": 0
+        },
+        "12": {
+          "sample_positions": 25600,
+          "rejected_samples": 0,
+          "rays_with_rejections": 0,
+          "max_reducer_changed_rays": 0,
+          "mean_max_reducer_drop": 0.0,
+          "mean_reducer_change": 0.0,
+          "zero_offset_rejected": 0
+        },
+        "18": {
+          "sample_positions": 37888,
+          "rejected_samples": 8,
+          "rays_with_rejections": 7,
+          "max_reducer_changed_rays": 0,
+          "mean_max_reducer_drop": 0.0,
+          "mean_reducer_change": -0.0034385389854139845,
+          "zero_offset_rejected": 0
+        },
+        "24": {
+          "sample_positions": 50176,
+          "rejected_samples": 225,
+          "rays_with_rejections": 56,
+          "max_reducer_changed_rays": 5,
+          "mean_max_reducer_drop": 0.0263671875,
+          "mean_reducer_change": -0.051629392663248376,
+          "zero_offset_rejected": 0
+        },
+        "31": {
+          "sample_positions": 64512,
+          "rejected_samples": 1351,
+          "rays_with_rejections": 247,
+          "max_reducer_changed_rays": 19,
+          "mean_max_reducer_drop": 0.2373046875,
+          "mean_reducer_change": -0.4937737197849133,
+          "zero_offset_rejected": 0
+        }
+      },
+      "max_intensity_drop": 52.0,
+      "profile_pixel_rc": [
+        28,
+        1
+      ],
+      "rejected_margin_stats": {
+        "min": 3.2986225254166204,
+        "median": 9.172465037066136
+      }
+    },
+    {
+      "center_rc": [
+        272,
+        115
+      ],
+      "shape": [
+        32,
+        32,
+        63
+      ],
+      "geometry": {
+        "candidate_triangles": 412,
+        "queries": 64512,
+        "unique_voxel_centres": 60164,
+        "max_triangle_radius": 50.49029566038965,
+        "max_exact_candidate_count": 24,
+        "max_nearest_distance": 33.218356611788295
+      },
+      "chunk_sha256": {
+        "118/42/56": "82b3f375b18b34425ecd0f7d1cf0a06a27799464be84b4d84f98741951ce697b",
+        "118/42/57": "86bae110a21bb7b21f7d5f30948587bbad6cbbde2cee47d32f3b91321ec63611",
+        "118/43/56": "f6e27bdd2b7a8d935e8df30ba82bfe30b13372cc6f58eed9f4dd9e489c90df35",
+        "118/43/57": "1bfb87ecd96d79b7a96ce1edd2fc700c7fa578447f818d61576037e16b2c563c",
+        "118/43/58": "487c8dc33c388fe51ab6da56198c7748f6d7da8ab2640af5891842cfd3e32d95",
+        "118/44/56": "3ac36ebd3c573d173dee108617d9a25a9ca612cb2c01bd5f293ad0fcd3c5abb8",
+        "118/44/57": "70db35a4d96fc758d2705125db81bdc101da5cbd3c8d40374b3854bea95d6914",
+        "118/44/58": "fe5875408076680a8d947b8f339dde369f5618bb1562f547b9852bc78465c4c2",
+        "118/45/57": "d19070a631463228ad5249aa2904d5f8c05abbe4c0070f0e94f6fb8501b34f66",
+        "118/45/58": "194886b02dfc00416f2c241dc577fe6629e8c4044148ec6ba2a889c031208dd4",
+        "118/46/57": "b15e1cd9a7b43a4ac6676f1809b664ba8bab2fc94b189cdee3cdaf0a115a8912",
+        "118/46/58": "1dc778dbfec01481aa56f7ba3ca03970f0dc33361c268de77ec67dc79ebd1333",
+        "119/42/57": "ac401662d3afb0704bdbd98e813f6e49b47afe944d79b4ff8f2d94dd6f17d45b",
+        "119/42/58": "76405fbcf5d65729075cdac0e285b9fbf2711dd5311371561e50361a8bef9903",
+        "119/42/59": "5a90d156dadb21806ec144603a58ab9c13f5b791dace74f83220080656b98bc0",
+        "119/43/57": "30ce84cde1a4ae0608dc4ecf6c74628d98bb89f40b4255d49f386fb0be5fe933",
+        "119/43/58": "b481ef73ba3fd3527352498270c448166139b2c745ef29751105cd29dfadfd17",
+        "119/43/59": "b95e513b9e2eea3f049eca0378adb428bdca68be6ff16a7e3e94a7df83adb041",
+        "119/44/57": "0927f50df1c1823766ed08c6d194a3667acd2be734f1c35651be624362a734bf",
+        "119/44/58": "aad812421e53d48892ed2f73c3434f602244a182fbdc1beba1e4d02cae57f649",
+        "119/44/59": "8751f8cac588a16762fe4594d7aae09a9467e693d4bacdc3036950b1d8a4bf4e",
+        "119/45/57": "4c384979eac75789a8e7d3fba2e04d2e4e7788f37d54a94c3667fe40ec2bc56d",
+        "119/45/58": "0e4ffb700a63a191fd842d55e1ebe7ced8115ff9a601f6a19bb2ba94aed44fcf",
+        "119/45/59": "af413dbc2028c477bbb4c899626c2de8da39cae67ae2a6cb39cc38d37e86f275",
+        "119/46/57": "e9dea6b5d4bf75036c905fdb4bd6415e11a09a6a89355d2261dc25b958f9942f",
+        "119/46/58": "1ef4eaab0b41c9aa05efc9de7184e678fbdc5b6288015244679574dad16c28bb",
+        "119/46/59": "4ca99f32927b8c7c70bce31dbde956fc4cc1d345220d85423a5969f9b4cc3ff9",
+        "120/42/58": "7ecaddc385b76453a908907db623410561a5360faf8a1470ba50875c1d04d73b",
+        "120/42/59": "b09759ed5ae7f25ba90ba26bda043bb53582974d05624b396787f8818c8a95e9",
+        "120/43/58": "eb444854d3fd51a2b254a47bb4e6385a45cb67773e5d1fde6d1e1cc294eb653a",
+        "120/43/59": "872676bdba1f84dde7d43904909a2f75c9dc83238040c6c7db08af6299456840",
+        "120/44/58": "a55b1cee72c74ab291e20748a0a69bc6d52ad22fa70173932c728399e763af62",
+        "120/44/59": "d7e95a2b1585d50ce80e3af4683a8eb6d46f856050a5898c7a5730091b4af9f5",
+        "120/44/60": "7dbcb4527a0035083d8cad94527b69c57df327a6a66060156e15617bb66f721b",
+        "120/45/59": "6ba6b82369e1a432881a9b21fe187d7468fc66a45728134ff4978665b9e1bbf6",
+        "120/45/60": "d676313ec99ba4b60c1645ccbdb3d9450d919d425dafd437ec325e480fc03634",
+        "120/46/59": "02de1cb16b84e8c1e3f6b8dd207153c6815e53811d322e7b5632ec1145822e43",
+        "120/46/60": "6af024bb64dfdeae672d467b94701a1e16ebb9287c522ec78cb9d57011b04668",
+        "121/42/59": "2e9c4bf345aa58720cf7acf3e42ae7d7cf04be224a7f41669d8f779b34be7b31",
+        "121/43/59": "c6340d66a4dec8ef6367715835c62f5a0f3196f37967c683ca094cab3f7f0677",
+        "121/44/59": "5d25d1e2a01c06007ab0ceb7c9d0e1aa9106a6ef6ca3462dc2a218bf4e075cbb",
+        "121/44/60": "5ee43ca818a13ebf57aa8c9c3bb2ba4f395a2190f27af1d64b2cd888a7201b01",
+        "121/45/59": "02997109d0f6c665586819b1ae7cc6f745844ca46c6d399b79cbc6db633253b1",
+        "121/45/60": "302b49dc6e09b772889d78c9a76dd583d23c792b5bb81a47783332b703e40749",
+        "121/46/59": "7e28d490f7c5a22404e4b0d80b71eddde5e1e71475a4a620cb548164a52680ba",
+        "121/46/60": "827b3e50901dad838b03dd167f3c96b0518d8470538105be43b7291d85feab32"
+      },
+      "results_by_halfwidth": {
+        "6": {
+          "sample_positions": 13312,
+          "rejected_samples": 0,
+          "rays_with_rejections": 0,
+          "max_reducer_changed_rays": 0,
+          "mean_max_reducer_drop": 0.0,
+          "mean_reducer_change": 0.0,
+          "zero_offset_rejected": 0
+        },
+        "12": {
+          "sample_positions": 25600,
+          "rejected_samples": 0,
+          "rays_with_rejections": 0,
+          "max_reducer_changed_rays": 0,
+          "mean_max_reducer_drop": 0.0,
+          "mean_reducer_change": 0.0,
+          "zero_offset_rejected": 0
+        },
+        "18": {
+          "sample_positions": 37888,
+          "rejected_samples": 0,
+          "rays_with_rejections": 0,
+          "max_reducer_changed_rays": 0,
+          "mean_max_reducer_drop": 0.0,
+          "mean_reducer_change": 0.0,
+          "zero_offset_rejected": 0
+        },
+        "24": {
+          "sample_positions": 50176,
+          "rejected_samples": 0,
+          "rays_with_rejections": 0,
+          "max_reducer_changed_rays": 0,
+          "mean_max_reducer_drop": 0.0,
+          "mean_reducer_change": 0.0,
+          "zero_offset_rejected": 0
+        },
+        "31": {
+          "sample_positions": 64512,
+          "rejected_samples": 0,
+          "rays_with_rejections": 0,
+          "max_reducer_changed_rays": 0,
+          "mean_max_reducer_drop": 0.0,
+          "mean_reducer_change": 0.0,
+          "zero_offset_rejected": 0
+        }
+      },
+      "max_intensity_drop": 0.0,
+      "profile_pixel_rc": [
+        0,
+        0
+      ],
+      "rejected_margin_stats": {
+        "min": null,
+        "median": null
+      }
+    }
+  ],
+  "limitations": "Real CT intensity reducer comparison, not a native VC3D output, ink-model validation, or proof of improved text readability. Crops deliberately selected at previously reported collision; not population prevalence."
+}

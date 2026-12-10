@@ -1,0 +1,211 @@
+{
+  "source_mesh": "mesh",
+  "input_sha256": {
+    "x.tif": "eb67d23084ce168abcefeee8db84cea0b34bb09168aabf9a19df5e814afbfe62",
+    "y.tif": "c3b51afed8e06934b83075108b8d9e6db5357636c1e1846a21312353b83b7cd2",
+    "z.tif": "6014104c90eb496bf1194f7f2509f33f9dc89381cff757d3cc6318a627d80dd4",
+    "meta.json": "b61d026c76d644d5a90d75fd4c87f0e929c13baf0b8675a7b0dd49616c20fca4"
+  },
+  "CT_source": "https://data.aws.ash2txt.org/samples/PHerc1667/volumes/20231117161658-7.910um-53keV-masked.zarr",
+  "radius": 54,
+  "local_uv_cell_threshold": 3,
+  "distance_margin_voxels": 1.0,
+  "render_subdivision": 4,
+  "distance_query": "integer CT voxel centres used for nearest-neighbor sampling",
+  "patches": [
+    {
+      "center_rc": [
+        205,
+        187
+      ],
+      "shape": [
+        32,
+        32,
+        109
+      ],
+      "geometry": {
+        "candidate_triangles": 4606,
+        "queries": 111616,
+        "unique_voxel_centres": 103181,
+        "max_triangle_radius": 15.691113988385485,
+        "max_exact_candidate_count": 96,
+        "max_nearest_distance": 54.937138082829414
+      },
+      "chunk_sha256": {
+        "59/14/6": "d5067fc1066523901f8cbc48b9464bf00c3692cd7dac072b5ded0751c4ef5b18",
+        "59/15/6": "8d2af0896f7599aa7a9c273e40b66fd775d58c5a05d46ec1a4ab059135ce7c16",
+        "60/14/5": "5ef098692404dfa0e1ef2ec7928cc342de6b8d2bf254642d16b8c3b65d7f69d1",
+        "60/14/6": "3b4a4cd84dc49477f301b24b1b183bcf637b3f711cf2b2714d5fa92095a3c439",
+        "60/15/5": "e6499471aa8e702d5b0bedd00e280b79aaa8e6ce45a61f27b438504a43db6acd",
+        "60/15/6": "d9cdb21c9028cbcda83f475797d90fdfa71e06b8a778af3773be138789aa01bd",
+        "61/14/5": "54500b2373bebd5497c69739f5c5eef0df49dcfc2f1163b218b1a7f1e648a8a8",
+        "61/14/6": "34dcbd345393216ecb62c90053733040d714f4a713d05be6a4a4ce5daee976d0",
+        "61/15/5": "c5d83b6ac7de48587b9dc60816627c69e19dda9a2cb0bb937ebf243b87f9a0eb",
+        "61/15/6": "5eadbf4041eb1399b43f22eec6dbfa699ab1be5afecfdc8ee2188dc50fb2ba91"
+      },
+      "results_by_halfwidth": {
+        "6": {
+          "sample_positions": 13312,
+          "rejected_samples": 35,
+          "rays_with_rejections": 33,
+          "max_reducer_changed_rays": 7,
+          "mean_max_reducer_drop": 0.09375,
+          "mean_reducer_change": -0.03650215344551282,
+          "zero_offset_rejected": 0
+        },
+        "12": {
+          "sample_positions": 25600,
+          "rejected_samples": 955,
+          "rays_with_rejections": 230,
+          "max_reducer_changed_rays": 70,
+          "mean_max_reducer_drop": 2.1533203125,
+          "mean_reducer_change": -0.3659126402083406,
+          "zero_offset_rejected": 0
+        },
+        "18": {
+          "sample_positions": 37888,
+          "rejected_samples": 2936,
+          "rays_with_rejections": 407,
+          "max_reducer_changed_rays": 155,
+          "mean_max_reducer_drop": 5.0537109375,
+          "mean_reducer_change": -0.737923600575642,
+          "zero_offset_rejected": 0
+        },
+        "24": {
+          "sample_positions": 50176,
+          "rejected_samples": 6472,
+          "rays_with_rejections": 718,
+          "max_reducer_changed_rays": 197,
+          "mean_max_reducer_drop": 6.662109375,
+          "mean_reducer_change": -0.5139293151572509,
+          "zero_offset_rejected": 0
+        },
+        "36": {
+          "sample_positions": 74752,
+          "rejected_samples": 17325,
+          "rays_with_rejections": 1002,
+          "max_reducer_changed_rays": 303,
+          "mean_max_reducer_drop": 10.048828125,
+          "mean_reducer_change": -0.14014178722382842,
+          "zero_offset_rejected": 0
+        },
+        "54": {
+          "sample_positions": 111616,
+          "rejected_samples": 35701,
+          "rays_with_rejections": 1024,
+          "max_reducer_changed_rays": 496,
+          "mean_max_reducer_drop": 15.3154296875,
+          "mean_reducer_change": -0.19545092930552366,
+          "zero_offset_rejected": 0
+        }
+      },
+      "max_intensity_drop": 150.0,
+      "profile_pixel_rc": [
+        11,
+        2
+      ],
+      "rejected_margin_stats": {
+        "min": 1.0033082760191618,
+        "median": 23.503841205089806
+      }
+    },
+    {
+      "center_rc": [
+        205,
+        421
+      ],
+      "shape": [
+        32,
+        32,
+        109
+      ],
+      "geometry": {
+        "candidate_triangles": 4978,
+        "queries": 111616,
+        "unique_voxel_centres": 104204,
+        "max_triangle_radius": 15.691113988385485,
+        "max_exact_candidate_count": 96,
+        "max_nearest_distance": 44.17638732675186
+      },
+      "chunk_sha256": {
+        "59/15/6": "8d2af0896f7599aa7a9c273e40b66fd775d58c5a05d46ec1a4ab059135ce7c16",
+        "60/14/5": "5ef098692404dfa0e1ef2ec7928cc342de6b8d2bf254642d16b8c3b65d7f69d1",
+        "60/14/6": "3b4a4cd84dc49477f301b24b1b183bcf637b3f711cf2b2714d5fa92095a3c439",
+        "60/15/5": "e6499471aa8e702d5b0bedd00e280b79aaa8e6ce45a61f27b438504a43db6acd",
+        "60/15/6": "d9cdb21c9028cbcda83f475797d90fdfa71e06b8a778af3773be138789aa01bd",
+        "60/16/5": "96b4f52936411d7b918861974658f79d948a7881fe149b661993e9fcc7fa86fd",
+        "60/16/6": "f833700f739af6ed3893ee9c14cf76b139cea84b40a044effa7b37483a58439b",
+        "61/14/5": "54500b2373bebd5497c69739f5c5eef0df49dcfc2f1163b218b1a7f1e648a8a8",
+        "61/14/6": "34dcbd345393216ecb62c90053733040d714f4a713d05be6a4a4ce5daee976d0",
+        "61/15/5": "c5d83b6ac7de48587b9dc60816627c69e19dda9a2cb0bb937ebf243b87f9a0eb",
+        "61/15/6": "5eadbf4041eb1399b43f22eec6dbfa699ab1be5afecfdc8ee2188dc50fb2ba91"
+      },
+      "results_by_halfwidth": {
+        "6": {
+          "sample_positions": 13312,
+          "rejected_samples": 23,
+          "rays_with_rejections": 23,
+          "max_reducer_changed_rays": 0,
+          "mean_max_reducer_drop": 0.0,
+          "mean_reducer_change": -0.005890675080128256,
+          "zero_offset_rejected": 0
+        },
+        "12": {
+          "sample_positions": 25600,
+          "rejected_samples": 1575,
+          "rays_with_rejections": 419,
+          "max_reducer_changed_rays": 87,
+          "mean_max_reducer_drop": 1.814453125,
+          "mean_reducer_change": -1.487638682115416,
+          "zero_offset_rejected": 0
+        },
+        "18": {
+          "sample_positions": 37888,
+          "rejected_samples": 5896,
+          "rays_with_rejections": 676,
+          "max_reducer_changed_rays": 169,
+          "mean_max_reducer_drop": 4.4482421875,
+          "mean_reducer_change": -1.7629840208207703,
+          "zero_offset_rejected": 0
+        },
+        "24": {
+          "sample_positions": 50176,
+          "rejected_samples": 12713,
+          "rays_with_rejections": 965,
+          "max_reducer_changed_rays": 212,
+          "mean_max_reducer_drop": 6.201171875,
+          "mean_reducer_change": -0.767498438079332,
+          "zero_offset_rejected": 0
+        },
+        "36": {
+          "sample_positions": 74752,
+          "rejected_samples": 32872,
+          "rays_with_rejections": 1024,
+          "max_reducer_changed_rays": 317,
+          "mean_max_reducer_drop": 9.7236328125,
+          "mean_reducer_change": 0.334020520411351,
+          "zero_offset_rejected": 0
+        },
+        "54": {
+          "sample_positions": 111616,
+          "rejected_samples": 69607,
+          "rays_with_rejections": 1024,
+          "max_reducer_changed_rays": 501,
+          "mean_max_reducer_drop": 15.9580078125,
+          "mean_reducer_change": 0.35105048039547293,
+          "zero_offset_rejected": 0
+        }
+      },
+      "max_intensity_drop": 162.0,
+      "profile_pixel_rc": [
+        0,
+        4
+      ],
+      "rejected_margin_stats": {
+        "min": 1.003539844435437,
+        "median": 24.148754628703315
+      }
+    }
+  ],
+  "limitations": "Real CT intensity reducer comparison, not a native VC3D output, ink-model validation, or proof of improved text readability. Crops deliberately selected at previously reported collision; not population prevalence."
+}

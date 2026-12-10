@@ -1,0 +1,11 @@
+test_degenerate_segment (test_ownership.TestOwnership.test_degenerate_segment) ... ok
+test_exact_neighbor_against_brute (test_ownership.TestOwnership.test_exact_neighbor_against_brute) ... ok
+test_parallel_sheets (test_ownership.TestOwnership.test_parallel_sheets) ... candidate faces 324 queries 7
+candidate faces 162 queries 7
+ok
+test_triangle_regions (test_ownership.TestOwnership.test_triangle_regions) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.014s
+
+OK
